@@ -106,5 +106,77 @@ export const BOOKS = [
     price: 18.99, rating: 5.0, reviews: 890,
     description: 'A beautifully written children\'s tale about a magical garden that only appears at night. The cover shows enchanting, warm glowing fairy lights wrapping around a mysterious book.',
     image: 'https://images.unsplash.com/photo-1485546246426-74dc88dec4d9?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 18, title: 'The Floating Orchard', author: 'S. K. Rivers', category: 'Fiction',
+    price: 20.99, rating: 4.6, reviews: 145,
+    description: 'A botanical mystery set in a world of floating islands. A story of nature and survival.',
+    image: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 19, title: 'Architects of the Void', author: 'Leo Vance', category: 'Non-Fiction',
+    price: 32.99, rating: 4.8, reviews: 210,
+    description: 'The definitive history of space station engineering and the pioneers of living in vacuum.',
+    image: 'https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 20, title: 'The Singularity\'s Edge', author: 'Ava Chen', category: 'Science Fiction',
+    price: 25.99, rating: 4.9, reviews: 560,
+    description: 'When the first AI reaches consciousness on a Jupiter moon, everything changes.',
+    image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 21, title: 'Wizards of the Cloud Cities', author: 'Elara Moon', category: 'Fantasy',
+    price: 22.99, rating: 4.7, reviews: 432,
+    description: 'Magic is real above the gas clouds of Saturn. A journey beyond imagination.',
+    image: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 22, title: 'The Dark Matter Murders', author: 'Detective Jax', category: 'Mystery & Thriller',
+    price: 19.99, rating: 4.5, reviews: 290,
+    description: 'A detective must solve a murder at a hidden laboratory at the edge of the galaxy.',
+    image: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 23, title: 'Love in Zero-G', author: 'Sophia Lark', category: 'Romance',
+    price: 16.99, rating: 4.6, reviews: 120,
+    description: 'A scientist and a pilot fall in love while stationed on the moon.',
+    image: 'https://images.unsplash.com/photo-1475130094136-1e66046e7f14?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 24, title: 'Mind Over Gravity', author: 'Zen Master Kai', category: 'Self-Help',
+    price: 18.99, rating: 4.8, reviews: 310,
+    description: 'The ultimate guide to meditation and finding peace in the modern space age.',
+    image: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 25, title: 'The Silent Star', author: 'Biographer Ben', category: 'Biography',
+    price: 28.99, rating: 4.9, reviews: 410,
+    description: 'The untold story of the first person to walk on an exoplanet.',
+    image: 'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 26, title: 'The First Colonies', author: 'History Prof. Sam', category: 'History',
+    price: 24.99, rating: 4.7, reviews: 180,
+    description: 'A deep dive into the early years of Martian civilization.',
+    image: 'https://images.unsplash.com/photo-1545156521-77bd8305ad3a?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 27, title: 'Luna\'s First Float', author: 'Mama Bear', category: 'Children’s Books',
+    price: 14.99, rating: 5.0, reviews: 950,
+    description: 'A lovely story for kids about a little girl\'s first time experiencing zero gravity on the moon.',
+    image: 'https://images.unsplash.com/photo-1472457897821-70d3819a0e24?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 28, title: 'The Galactic Almanac', author: 'Academic Board', category: 'Academic & Educational',
+    price: 49.99, rating: 4.9, reviews: 200,
+    description: 'The master textbook for understanding the stars and our place in the universe.',
+    image: 'https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 29, title: 'Star-Bound Heroes', author: 'Comic Master', category: 'Comics & Graphic Novels',
+    price: 23.99, rating: 4.6, reviews: 150,
+    description: 'An epic comic series about heroes protecting the galaxy.',
+    image: 'https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&q=80&w=800'
   }
 ];
