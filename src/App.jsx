@@ -6,9 +6,11 @@ import ProductDetails from './components/ProductDetails';
 import Cart from './components/Cart';
 import Checkout from './components/Checkout';
 import Footer from './components/Footer';
+import Libraries from './components/Libraries';
+import Archives from './components/Archives';
 
 function App() {
-  const [view, setView] = useState('home'); // home, details, cart, checkout
+  const [view, setView] = useState('home'); // home, details, cart, checkout, libraries, archives
   const [selectedBook, setSelectedBook] = useState(null);
 
   const [cart, setCart] = useState(() => {
@@ -93,6 +95,14 @@ function App() {
             setView={setView} 
             clearCart={clearCart}
           />
+        )}
+
+        {view === 'libraries' && (
+          <Libraries setView={setView} />
+        )}
+
+        {view === 'archives' && (
+          <Archives setView={setView} />
         )}
       </main>
 

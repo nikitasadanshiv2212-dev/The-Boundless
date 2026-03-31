@@ -28,8 +28,8 @@ export default function Header({ cartCount, setView }) {
             setView('home');
             setTimeout(() => document.getElementById('shop-section')?.scrollIntoView({ behavior: 'smooth' }), 100);
           }} className="hover:text-cyan-400 transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[1px] after:bg-cyan-400 hover:after:w-full after:transition-all">Universes</button>
-          <button className="text-white/40 hover:text-white transition-colors cursor-help">Library</button>
-          <button className="text-white/40 hover:text-white transition-colors cursor-help">Archive</button>
+          <button onClick={() => setView('libraries')} className="hover:text-cyan-400 transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[1px] after:bg-cyan-400 hover:after:w-full after:transition-all">Libraries</button>
+          <button onClick={() => setView('archives')} className="hover:text-cyan-400 transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[1px] after:bg-cyan-400 hover:after:w-full after:transition-all">Archives</button>
         </nav>
         
         <div className="flex items-center gap-4">
