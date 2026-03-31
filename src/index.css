@@ -97,6 +97,14 @@
     background-clip: text;
   }
   
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
   .floating-anim {
     animation: float var(--duration, 6s) ease-in-out infinite;
   }
