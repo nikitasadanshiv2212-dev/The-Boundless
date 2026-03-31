@@ -178,5 +178,101 @@ export const BOOKS = [
     price: 23.99, rating: 4.6, reviews: 150,
     description: 'An epic comic series about heroes protecting the galaxy.',
     image: 'https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 30, title: 'Steve Jobs', author: 'Walter Isaacson', category: 'Biography',
+    price: 26.99, rating: 4.8, reviews: 1540,
+    description: 'The exclusive biography of the creative visionary who transformed the world of technology.',
+    image: 'https://images.unsplash.com/photo-1544465544-1b71aee9dfa3?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 31, title: 'Becoming', author: 'Michelle Obama', category: 'Biography',
+    price: 24.99, rating: 4.9, reviews: 2300,
+    description: 'An intimate, powerful, and inspiring memoir by the former First Lady of the United States.',
+    image: 'https://images.unsplash.com/photo-1541339907198-e08759dfc3f0?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 32, title: 'The Art of War', author: 'Sun Tzu', category: 'History',
+    price: 12.99, rating: 4.7, reviews: 4500,
+    description: 'The ancient Chinese military treatise dating from the Late Spring and Autumn Period.',
+    image: 'https://images.unsplash.com/photo-1533158326339-7f3cf2404354?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 33, title: 'Sapiens', author: 'Yuval Noah Harari', category: 'History',
+    price: 28.99, rating: 4.9, reviews: 5600,
+    description: 'A brief history of humankind, exploring how biology and history have defined us.',
+    image: 'https://images.unsplash.com/photo-1550976037-23508207908c?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 34, title: 'Illustrated Alice', author: 'Lewis Carroll', category: 'Children’s Books',
+    price: 34.99, rating: 4.9, reviews: 670,
+    description: 'A beautifully animated edition of Alice’s Adventures in Wonderland with interactive-style art.',
+    image: 'https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 35, title: 'The Polar Express', author: 'Chris Van Allsburg', category: 'Children’s Books',
+    price: 21.99, rating: 5.0, reviews: 1200,
+    description: 'A magical animated journey to the North Pole that has captured children\'s hearts for generations.',
+    image: 'https://images.unsplash.com/photo-1510172951991-859a6971aadc?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 36, title: 'Verity', author: 'Colleen Hoover', category: 'Mystery & Thriller',
+    price: 18.99, rating: 4.7, reviews: 3400,
+    description: 'A psychological thriller that will keep you guessing until the very last page.',
+    image: 'https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 37, title: 'It Ends with Us', author: 'Colleen Hoover', category: 'Mystery & Thriller',
+    price: 17.99, rating: 4.6, reviews: 5200,
+    description: 'A heart-wrenching novel about love and the impossible choices it sometimes demands.',
+    image: 'https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 38, title: 'Pride and Prejudice', author: 'Jane Austen', category: 'Romance',
+    price: 14.99, rating: 4.9, reviews: 8900,
+    description: 'The ultimate classic romance exploring the themes of love and social standing.',
+    image: 'https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 39, title: 'The Hating Game', author: 'Sally Thorne', category: 'Romance',
+    price: 16.99, rating: 4.5, reviews: 1200,
+    description: 'A modern workplace romance that proves there\'s a thin line between love and hate.',
+    image: 'https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 40, title: 'Atomic Habits', author: 'James Clear', category: 'Self-Help',
+    price: 22.99, rating: 4.9, reviews: 7500,
+    description: 'An easy & proven way to build good habits & break bad ones, focusing on tiny changes.',
+    image: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 41, title: 'The Power of Now', author: 'Eckhart Tolle', category: 'Self-Help',
+    price: 19.99, rating: 4.8, reviews: 4300,
+    description: 'A guide to spiritual enlightenment and finding peace in the present moment.',
+    image: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 42, title: 'The Alchemist', author: 'Paulo Coelho', category: 'Fiction',
+    price: 15.99, rating: 4.9, reviews: 12000,
+    description: 'A philosophical novel about following your dreams and listening to your heart.',
+    image: 'https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 43, title: 'A Gentleman in Moscow', author: 'Amor Towles', category: 'Fiction',
+    price: 24.99, rating: 4.8, reviews: 3100,
+    description: 'A man sentenced to house arrest in a luxury hotel must rediscover the meaning of life.',
+    image: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 44, title: 'Pedagogy of the Oppressed', author: 'Paulo Freire', category: 'Academic & Educational',
+    price: 29.99, rating: 4.7, reviews: 890,
+    description: 'A foundational text for critical pedagogy and educational transformation.',
+    image: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=800'
+  },
+  {
+    id: 45, title: 'The Montessori Method', author: 'Maria Montessori', category: 'Academic & Educational',
+    price: 21.99, rating: 4.8, reviews: 540,
+    description: 'A revolutionary approach to education focusing on self-directed activity and hands-on learning.',
+    image: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=800'
   }
 ];
